@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="580" xmlns="http://www.w3.org/2000/svg">
+
+    <!-- Marco general del lienzo (rect) -->
+    <rect x="15" y="15" width="770" height="550" rx="12" ry="12"
+          fill="whitesmoke" stroke="slategray" stroke-width="2"/>
+
+    <!-- Encabezado y subtítulo (text con distintos tamaños, fuentes y colores) -->
+    <text x="40" y="58" font-family="Arial" font-size="26" font-weight="bold" fill="navy">
+        Práctica SVG en Java 2D: Integración de Figuras
+    </text>
+    <text x="40" y="84" font-family="Georgia" font-size="16" fill="darkred">
+        Elementos soportados: line, circle, polyline, rect, ellipse y text
+    </text>
+
+    <!-- Línea divisoria (line: verificación de funcionalidad original) -->
+    <line x1="40" y1="98" x2="760" y2="98" stroke="steelblue" stroke-width="3"/>
+
+    <!-- Sección 1: Rectángulos (normal y con esquinas redondeadas rx/ry) -->
+    <text x="40" y="128" font-family="Arial" font-size="15" font-weight="bold" fill="black">
+        1. Rectángulos (rect)
+    </text>
+    <rect x="40" y="142" width="170" height="90"
+          fill="yellow" stroke="black" stroke-width="2"/>
+    <rect x="235" y="142" width="145" height="90" rx="20" ry="20"
+          fill="lightgreen" stroke="darkgreen" stroke-width="3"/>
+
+    <!-- Sección 2: Elipses con radios distintos (horizontal y vertical) -->
+    <text x="425" y="128" font-family="Arial" font-size="15" font-weight="bold" fill="black">
+        2. Elipses (ellipse)
+    </text>
+    <ellipse cx="525" cy="187" rx="95" ry="45"
+             fill="lightblue" stroke="navy" stroke-width="3"/>
+    <ellipse cx="695" cy="195" rx="45" ry="68"
+             fill="peachpuff" stroke="chocolate" stroke-width="3"/>
+
+    <!-- Sección 3: Polilíneas con distintas cantidades de vértices -->
+    <text x="40" y="295" font-family="Arial" font-size="15" font-weight="bold" fill="black">
+        3. Polilíneas (polyline: abierta sin relleno y con relleno)
+    </text>
+    <!-- Polilínea 1: 5 vértices, abierta, sin relleno -->
+    <polyline points="45,420 110,330 175,420 240,330 305,420"
+              fill="none" stroke="blue" stroke-width="4"/>
+    <!-- Polilínea 2: 4 vértices, con relleno (cierra implícitamente el relleno, contorno abierto) -->
+    <polyline points="355,420 420,320 495,355 545,420"
+              fill="khaki" stroke="crimson" stroke-width="3"/>
+
+    <!-- Sección 4: Funcionalidad original (circle + line superpuestos en orden del SVG) -->
+    <text x="585" y="295" font-family="Arial" font-size="15" font-weight="bold" fill="black">
+        4. Círculo y líneas
+    </text>
+    <circle cx="670" cy="380" r="55" fill="lavender" stroke="purple" stroke-width="3"/>
+    <circle cx="670" cy="380" r="24" fill="coral" stroke="darkred" stroke-width="2"/>
+    <line x1="600" y1="380" x2="740" y2="380" stroke="black" stroke-width="2"/>
+    <line x1="670" y1="315" x2="670" y2="445" stroke="black" stroke-width="2"/>
+
+    <!-- Sección 5: Demostración adicional de texto (distintas fuentes, colores y línea base) -->
+    <line x1="40" y1="510" x2="760" y2="510" stroke="gray" stroke-width="1"/>
+    <text x="40" y="510" font-family="Arial" font-size="22" fill="teal">
+        Programación gráfica con Java 2D (línea base en y=510)
+    </text>
+    <text x="40" y="544" font-family="Consolas" font-size="14" fill="#444444">
+        Universidad de Sonora — Desarrollo de Sistemas III | Archivo de prueba: test_shapes.svg
+    </text>
+</svg>
