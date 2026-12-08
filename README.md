@@ -1,4 +1,24 @@
-##  Procesamiento y visualización de archivos SVG con Java
+# Práctica de laboratorio: Implementación de elementos gráficos SVG en Java (SAX + Swing + Java 2D)
+
+**Estudiante:** Tirado Lam José Carlos (Matrícula: 225213509)  
+**Docente:** René Francisco Navarro Hernandez  
+**Curso:** Desarrollo de Sistemas III — Universidad de Sonora
+
+> **Estado de la entrega:** el visualizador SVG original (que solo dibujaba `line` y `circle`) fue extendido preservando su arquitectura SAX + Swing para soportar **`polyline`**, **`rect`** *(incluyendo esquinas redondeadas `rx`/`ry`)*, **`ellipse`** y **`text`** mediante una jerarquía polimórfica (`SVGShape`), manteniendo compatibilidad con `line` y `circle`.
+
+### Entregables principales
+- **Reporte técnico completo (análisis, diseño, comparación y 5 preguntas de reflexión):** [REPORTE_PRACTICA_SVG.md](REPORTE_PRACTICA_SVG.md)
+- **Archivo SVG de pruebas:** [svg/test_shapes.svg](svg/test_shapes.svg)
+- **Diagrama de clases UML:** [evidencias/diagrama_clases.png](evidencias/diagrama_clases.png)
+- **Comparación Java 2D vs. Navegador (Microsoft Edge):** [evidencias/comparacion_java_vs_navegador.png](evidencias/comparacion_java_vs_navegador.png)
+- **Pruebas unitarias JUnit 5 (5/5 exitosas):** `.\gradlew.bat test` (Windows) / `./gradlew test` (Linux/macOS)
+- **Ejecutar visualizador:** `java -cp build/classes/java/main mx.unison.svg.display.DisplayDiagram svg/test_shapes.svg`
+
+![Comparación Java 2D vs Navegador](evidencias/comparacion_java_vs_navegador.png)
+
+---
+
+##  Procesamiento y visualización de archivos SVG con Java (Documentación del proyecto base)
 
 Proyecto didáctico que muestra cómo leer documentos **SVG (Scalable Vector Graphics)** mediante el analizador XML **SAX**,
 describir sus elementos, calcular propiedades geométricas y dibujar algunas figuras en una ventana **Swing/Java 2D**.
